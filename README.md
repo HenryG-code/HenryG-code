@@ -44,6 +44,13 @@ A full-stack fitness tracker I use myself: authenticated accounts, workout and w
 **Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL · React Native · Expo**  
 [Code](https://github.com/HenryG-code/MyFitnessApp) · [Live app](https://fitness.weblytics.co.za)
 
+### [Universe Atlas](https://github.com/HenryG-code/nasa-api-solar-system)
+
+A full-screen space explorer: NASA's live camera feed from the International Space Station, a real-time ISS tracker, an interactive top-down solar system and NASA photo galleries served sharp on any screen. Plain JavaScript with no framework or build step, deployed on Cloudflare.
+
+**JavaScript · HTML · CSS · NASA APIs · Cloudflare Workers**  
+[Code](https://github.com/HenryG-code/nasa-api-solar-system) · [Live site](https://nasa-api-solar-system.gagianohenry.workers.dev/)
+
 ### [PocketCloud](https://github.com/HenryG-code/Pocketcloud) — in progress
 
 A self-hosted cloud drive, and my project for learning Go and storage design. The repository currently holds the architecture, decision records, threat model and the storage feasibility trials in [`docs/benchmarks`](https://github.com/HenryG-code/Pocketcloud/tree/main/docs/benchmarks). The application itself is being built.
@@ -51,7 +58,7 @@ A self-hosted cloud drive, and my project for learning Go and storage design. Th
 **Go · PostgreSQL · S3-compatible object storage**  
 [Code](https://github.com/HenryG-code/Pocketcloud) · [Architecture](https://github.com/HenryG-code/Pocketcloud/blob/main/docs/architecture.md)
 
-Smaller experiments: [Universe Atlas](https://github.com/HenryG-code/Solar-system) (vanilla JavaScript and NASA APIs) and [Voxium Invaders](https://github.com/HenryG-code/Voxium-Invaders-Game) (React Native game prototype).
+Smaller experiment: [Voxium Invaders](https://github.com/HenryG-code/Voxium-Invaders-Game) (React Native game prototype).
 
 ## Tech stack
 
@@ -61,7 +68,7 @@ Smaller experiments: [Universe Atlas](https://github.com/HenryG-code/Solar-syste
 | **Data** | PostgreSQL, MySQL, SQL, Supabase, Neon |
 | **Integrations** | REST APIs, Microsoft Graph, 3CX, Shopify |
 | **Also worked with** | C#, ASP.NET Core, Node.js, Python, Java, Astro, React Native, Expo |
-| **Delivery** | Git, GitHub Actions, Docker, Kubernetes, Vercel, xneelo, cPanel |
+| **Delivery** | Git, GitHub Actions, Docker, Kubernetes, Vercel, Cloudflare Workers, xneelo, cPanel |
 | **Operating systems** | Windows, Linux (Ubuntu, Linux Mint) |
 | **Learning now** | Go, object storage, system architecture |
 
