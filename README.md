@@ -37,7 +37,7 @@ A website-health dashboard built on live Google PageSpeed Insights data: perform
 **Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL**  
 [Code](https://github.com/HenryG-code/website-performance-hub) · [Live app](https://performancehub.weblytics.co.za)
 
-### [LogFit](https://github.com/HenryG-code/MyFitnessApp)
+### [MyFitnessApp](https://github.com/HenryG-code/MyFitnessApp)
 
 A full-stack fitness tracker I use myself: authenticated accounts, workout and weight tracking, habits, meal planning and an Expo mobile companion.
 
