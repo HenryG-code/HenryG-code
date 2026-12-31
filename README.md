@@ -63,7 +63,7 @@ Smaller experiment: [Voxium Invaders](https://github.com/HenryG-code/Voxium-Inva
 | **Also worked with** | C#, ASP.NET Core, Node.js, Python, Java, Astro, React Native, Expo |
 | **Delivery** | Git, GitHub Actions, Docker, Kubernetes, Vercel, Cloudflare Workers, xneelo, cPanel |
 | **Operating systems** | Windows, Linux (Ubuntu, Linux Mint) |
-| **Learning now** | Go, object storage, system architecture |
+| **Learning now** | Rust, C++, system architecture |
 
 <p align="left">
   <picture>
