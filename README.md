@@ -51,13 +51,6 @@ A full-screen space explorer: NASA's live camera feed from the International Spa
 **JavaScript · HTML · CSS · NASA APIs · Cloudflare Workers**  
 [Code](https://github.com/HenryG-code/nasa-api-solar-system) · [Live site](https://nasa-api-solar-system.gagianohenry.workers.dev/)
 
-### [PocketCloud](https://github.com/HenryG-code/Pocketcloud) — in progress
-
-A self-hosted cloud drive, and my project for learning Go and storage design. The repository currently holds the architecture, decision records, threat model and the storage feasibility trials in [`docs/benchmarks`](https://github.com/HenryG-code/Pocketcloud/tree/main/docs/benchmarks). The application itself is being built.
-
-**Go · PostgreSQL · S3-compatible object storage**  
-[Code](https://github.com/HenryG-code/Pocketcloud) · [Architecture](https://github.com/HenryG-code/Pocketcloud/blob/main/docs/architecture.md)
-
 Smaller experiment: [Voxium Invaders](https://github.com/HenryG-code/Voxium-Invaders-Game) (React Native game prototype).
 
 ## Tech stack
