@@ -23,7 +23,7 @@ The source for this work is private. Case studies are on my [portfolio](https://
 
 | System | What it does | Built with |
 | :--- | :--- | :--- |
-| **CRM and lead management** (in development) | Brings website lead capture, the 3CX phone system and email into one application for follow-up and customer management. | 3CX, Microsoft Graph, REST APIs |
+| **CRM and lead management** (in production) | Brings website lead capture, the 3CX phone system and email into one application for follow-up and customer management. | 3CX, Microsoft Graph, REST APIs |
 | **Leads and sales dashboard** | Reporting on lead sources and sales activity, used by directors and the Head of Marketing. Mapped sales data informs branch planning. | TypeScript |
 | **TentPro Sync App** (in production) | Connects an ERP's stock and accounting functions with Shopify: inventory and price sync, automated product uploads, invoice printing. | Shopify, ERP integration |
 | **Multi-brand websites** | 12 company websites, including two full e-commerce sites, such as [SINO Plant](https://sinoplant.co.za/) and [TentPro](https://tentpro.co.za/). | PHP, Shopify Liquid, WordPress |
@@ -60,7 +60,7 @@ Smaller experiment: [Voxium Invaders](https://github.com/HenryG-code/Voxium-Inva
 | **Daily, in production** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, PHP, Shopify Liquid, WordPress |
 | **Data** | PostgreSQL, MySQL, SQL, Supabase, Neon |
 | **Integrations** | REST APIs, Microsoft Graph, 3CX, Shopify |
-| **Also worked with** | C#, ASP.NET Core, Node.js, Python, Java, Astro, React Native, Expo |
+| **Also worked with** | C#, C++, ASP.NET Core, Node.js, Python, Java, Astro, React Native, Expo |
 | **Delivery** | Git, GitHub Actions, Docker, Kubernetes, Vercel, Cloudflare Workers, xneelo, cPanel |
 | **Operating systems** | Windows, Linux (Ubuntu, Linux Mint) |
 | **Learning now** | Rust, C++, system architecture |
@@ -74,9 +74,11 @@ Smaller experiment: [Voxium Invaders](https://github.com/HenryG-code/Voxium-Inva
 
 ## What I'm focused on
 
-- Finishing PocketCloud's first usable release, with every claim backed by a recorded test.
-- Concurrency and distributed-system design in C# and ASP.NET Core.
-- Building AI features responsibly: validated output, evaluation sets and measured cost.
+- Learning CUDA and C++
+- Experimenting with SQL and SAS
+- Learning to create games and assets that are production quality
+- Creating scalable and user friendly mobile apps
+- API integrations into various different apps and systems
 
 ---
 
